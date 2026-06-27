@@ -1,0 +1,88 @@
+name: desh_explorer
+description: Smart Travel Guide & Trip Planner for Bangladesh
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^4.11.0
+  firebase_auth: ^6.5.4
+  cloud_firestore: ^6.6.0
+  firebase_storage: ^13.4.3
+  firebase_messaging: ^16.4.1
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.0
+  
+  # Navigation
+  go_router: ^13.0.1
+  
+  # Maps & Location
+  google_maps_flutter: ^2.5.0
+  geolocator: ^10.1.0
+  
+  # Local Storage
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+  
+  # Networking
+  dio: ^5.3.3
+  
+  # UI
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  flutter_rating_bar: ^4.0.1
+  carousel_slider: ^5.1.2
+  smooth_page_indicator: ^1.1.0
+  glassmorphism: ^3.0.0
+  flutter_staggered_animations: ^1.1.0
+  lottie: ^2.7.0
+  
+  # Utilities
+  intl: ^0.18.1
+  connectivity_plus: ^5.0.2
+  url_launcher: ^6.2.1
+  image_picker: ^1.0.5
+  permission_handler: ^11.0.1
+  
+  # Date & Time
+  table_calendar: ^3.0.9
+  
+  # Charts
+  fl_chart: ^0.65.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+    - assets/animations/
+    - assets/data/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
